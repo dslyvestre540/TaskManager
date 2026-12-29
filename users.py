@@ -5,3 +5,7 @@ class User:
 
     def display(self):
         return f"{self.name} - {self.email}"
+
+
+def create_user(name, email):
+    return User(name, email)
