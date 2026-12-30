@@ -31,6 +31,6 @@ git clone URL_DU_DEPOT
 
 ## Équipe
 
-- Développeur A : coordination et architecture
-- Développeur B : gestion des utilisateurs
-- Développeur C : gestion des tâches
+- Développeur A (Ze Ntolo) : coordination et architecture
+- Développeur B (Mache Wega): gestion des utilisateurs
+- Développeur C (Nkenne Armel): gestion des tâches
