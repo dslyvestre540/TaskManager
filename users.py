@@ -8,4 +8,4 @@ class User:
         return f"{self.name} ({self.email})"
 
     def is_valid(self):
-        return bool(self.name.strip() and self.email.strip())
+        return bool(self.name and self.email)
