@@ -1,11 +1,11 @@
 class User:
-    def __init__(self, name, email):
+    def __init__(self, user_id, name, email):
+        self.user_id = user_id
         self.name = name
         self.email = email
 
     def display(self):
-        return f"{self.name} - {self.email}"
+        return f"{self.name} ({self.email})"
 
-
-def create_user(name, email):
-    return User(name, email)
+    def is_valid(self):
+        return bool(self.name and self.email)
